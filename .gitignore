@@ -38,3 +38,7 @@ Thumbs.db
 
 # Node
 node_modules/
+
+# Couverture de tests
+.coverage
+htmlcov/
