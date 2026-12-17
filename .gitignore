@@ -35,3 +35,6 @@ htmlcov/
 Thumbs.db
 .venv/
 .venv-test/
+
+# Node
+node_modules/
